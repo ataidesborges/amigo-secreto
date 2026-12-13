@@ -1,0 +1,6 @@
+{
+  "name": "amigo-secreto",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}
